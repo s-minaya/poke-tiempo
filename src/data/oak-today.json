@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-28T14:47:28.874Z",
-  "source": "fallback",
-  "dayMode": "avistamiento",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T14:48:29.478Z",
+  "source": "ai",
+  "dayMode": "parte",
   "serious": false,
   "dialogues": [
     {
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "En el mapa domina el cielo poco nuboso. La previsión es para el domingo."
+      "text": "Vaya... En la península ibérica se concentran las máximas más bajas. Observemos cómo afecta a nuestras rutas."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
-      "tone": "cientifico",
-      "text": "Interesante. En el noroeste hay lluvia; además, Zapdos solo asoma en Pontevedra."
+      "tone": "neutral",
+      "text": "Curioso... El viento gana protagonismo en Canarias. Notemos su influencia en los vuelos de los Pokémon."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
       "tone": "guasa",
-      "text": "Gyarados parece tener la agenda llena. El viento gana protagonismo en Canarias y solo aparece en Gran Canaria."
+      "text": "Esto merece una anotación: En el noroeste domina el cielo poco nuboso. Castform ya está cambiando de ropa, ¡como si tuviera un armario sin fondo!"
     }
   ]
 }
