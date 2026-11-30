@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-29T14:48:29.478Z",
-  "source": "ai",
-  "dayMode": "parte",
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T17:44:04.399Z",
+  "source": "fallback",
+  "dayMode": "avistamiento",
   "serious": false,
   "dialogues": [
     {
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "Vaya... En la península ibérica se concentran las máximas más bajas. Observemos cómo afecta a nuestras rutas."
+      "text": "Bien. El cielo está poco nuboso en el mapa."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
-      "tone": "neutral",
-      "text": "Curioso... El viento gana protagonismo en Canarias. Notemos su influencia en los vuelos de los Pokémon."
+      "tone": "cientifico",
+      "text": "Interesante. Entre los lugares de Portugal representados en el mapa domina el cielo poco nuboso; además, Castform (Lluvia moderada) solo aparece en Barcelona."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
       "tone": "guasa",
-      "text": "Esto merece una anotación: En el noroeste domina el cielo poco nuboso. Castform ya está cambiando de ropa, ¡como si tuviera un armario sin fondo!"
+      "text": "Snorunt no piensa entrar en casa. En el sureste domina el cielo nuboso; además, solo aparece en León."
     }
   ]
 }
