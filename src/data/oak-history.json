@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-03",
+    "focusPokemonId": "charmander",
+    "leitmotifIds": [
+      "hoppip-vuela"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "focusPokemonId": "castform-rain",
     "leitmotifIds": [
@@ -31,10 +38,5 @@
     "leitmotifIds": [
       "hoppip-vuela"
     ]
-  },
-  {
-    "date": "2026-11-25",
-    "focusPokemonId": null,
-    "leitmotifIds": []
   }
 ]
