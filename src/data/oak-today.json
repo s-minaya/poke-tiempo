@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T00:44:27.292Z",
-  "source": "ai",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T05:57:37.392Z",
+  "source": "fallback",
   "dayMode": "avistamiento",
   "serious": false,
   "dialogues": [
@@ -9,19 +9,19 @@
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "Vaya... En el mapa domina el cielo poco nuboso. Observamos 27 de 70 sitios bajo ese manto."
+      "text": "El cielo está poco nuboso en el mapa."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
       "tone": "cientifico",
-      "text": "Curioso... En Canarias domina el cielo despejado. Solo 5 de 6 puntos lo confirman."
+      "text": "Vaya, esto merece una nota. El cielo está poco nuboso entre los lugares de Portugal representados en el mapa; además, Snorunt solo asoma en La Rioja."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
-      "tone": "guasa",
-      "text": "Interesante... En la meseta hay niebla. Hoppip, con la niebla, seguramente no logrará quedarse quieto."
+      "tone": "neutral",
+      "text": "Hay niebla en la meseta; además, Castform (Niebla) aparece en 17 lugares, entre ellos Lugo, Huesca y León."
     }
   ]
 }
