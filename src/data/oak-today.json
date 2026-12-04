@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-03T05:57:37.392Z",
-  "source": "fallback",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T06:38:48.885Z",
+  "source": "ai",
   "dayMode": "avistamiento",
   "serious": false,
   "dialogues": [
@@ -9,19 +9,19 @@
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "El cielo está poco nuboso en el mapa."
+      "text": "Vaya... En el mapa domina el cielo poco nuboso. Observemos cómo influye en la fauna local."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
       "tone": "cientifico",
-      "text": "Vaya, esto merece una nota. El cielo está poco nuboso entre los lugares de Portugal representados en el mapa; además, Snorunt solo asoma en La Rioja."
+      "text": "Curioso... En Canarias hay calima. La calima podría explicar la aparición de Snorunt."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
-      "tone": "neutral",
-      "text": "Hay niebla en la meseta; además, Castform (Niebla) aparece en 17 lugares, entre ellos Lugo, Huesca y León."
+      "tone": "guasa",
+      "text": "Interesante... En Canarias domina el cielo despejado. Mantener distancia con Gyarados es lo sensato."
     }
   ]
 }
