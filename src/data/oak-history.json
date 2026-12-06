@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-07",
+    "focusPokemonId": "solrock",
+    "leitmotifIds": []
+  },
+  {
     "date": "2026-12-06",
     "focusPokemonId": "hippowdon",
     "leitmotifIds": [
@@ -30,13 +35,6 @@
     "focusPokemonId": "castform-rain",
     "leitmotifIds": [
       "snorunt-frio"
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "focusPokemonId": "castform-ice",
-    "leitmotifIds": [
-      "castform-vestuario"
     ]
   }
 ]

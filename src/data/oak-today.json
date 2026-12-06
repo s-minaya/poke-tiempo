@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-05T14:59:31.141Z",
-  "source": "fallback",
-  "dayMode": "avistamiento",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T14:57:42.210Z",
+  "source": "ai",
+  "dayMode": "invasion",
   "serious": false,
   "dialogues": [
     {
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "En la península ibérica se concentran las máximas más bajas. La previsión es para el domingo."
+      "text": "Vaya... En la península ibérica se concentran las máximas más bajas."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
-      "tone": "cientifico",
-      "text": "Interesante. En el sureste hay tormentas; además, Hippowdon solo asoma en Gran Canaria. Habrá que anotarlo."
+      "tone": "epico",
+      "text": "¡Interesante! En la meseta se concentran las máximas más bajas."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
-      "tone": "guasa",
-      "text": "Castform ha vuelto a cambiarse de ropa. En Baleares hay lluvia y esta vez, Niebla: aparece en 11 lugares, entre ellos A Coruña, Lugo y Lleida."
+      "tone": "neutral",
+      "text": "Curioso... En el sureste hay tormentas."
     }
   ]
 }
