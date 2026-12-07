@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-06T14:57:42.210Z",
-  "source": "ai",
-  "dayMode": "invasion",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T17:53:42.337Z",
+  "source": "fallback",
+  "dayMode": "avistamiento",
   "serious": false,
   "dialogues": [
     {
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "Vaya... En la península ibérica se concentran las máximas más bajas."
+      "text": "En el mapa domina el cielo despejado."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
-      "tone": "epico",
-      "text": "¡Interesante! En la meseta se concentran las máximas más bajas."
+      "tone": "cientifico",
+      "text": "Interesante. El viento se hace notar en Canarias y Snorunt solo aparece en Lleida. Me lo apunto en el cuaderno."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
-      "tone": "neutral",
-      "text": "Curioso... En el sureste hay tormentas."
+      "tone": "guasa",
+      "text": "A Snorunt le va este tiempo; a mí, algo menos. En el Mediterráneo se concentran las máximas más altas y en Lleida la máxima no pasa de 7 °C."
     }
   ]
 }

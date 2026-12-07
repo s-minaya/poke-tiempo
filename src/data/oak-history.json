@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08",
+    "focusPokemonId": "snorunt",
+    "leitmotifIds": [
+      "snorunt-frio"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "focusPokemonId": "solrock",
     "leitmotifIds": []
@@ -28,13 +35,6 @@
     "focusPokemonId": "charmander",
     "leitmotifIds": [
       "hoppip-vuela"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "focusPokemonId": "castform-rain",
-    "leitmotifIds": [
-      "snorunt-frio"
     ]
   }
 ]
