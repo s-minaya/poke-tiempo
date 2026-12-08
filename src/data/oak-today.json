@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-07T17:53:42.337Z",
-  "source": "fallback",
-  "dayMode": "avistamiento",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T17:32:47.112Z",
+  "source": "ai",
+  "dayMode": "invasion",
   "serious": false,
   "dialogues": [
     {
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "En el mapa domina el cielo despejado."
+      "text": "Vaya... En el mapa domina el cielo despejado. Observamos la claridad en la mayor parte del mapa."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
-      "tone": "cientifico",
-      "text": "Interesante. El viento se hace notar en Canarias y Snorunt solo aparece en Lleida. Me lo apunto en el cuaderno."
+      "tone": "epico",
+      "text": "¡Interesante! El oleaje destaca en Canarias. El mar agitado sugiere una actividad inusual en las costas."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
       "tone": "guasa",
-      "text": "A Snorunt le va este tiempo; a mí, algo menos. En el Mediterráneo se concentran las máximas más altas y en Lleida la máxima no pasa de 7 °C."
+      "text": "Curioso... En Canarias se concentran las máximas más altas. Hoppip, con su leve brío, apenas logrará quedarse quieto."
     }
   ]
 }
