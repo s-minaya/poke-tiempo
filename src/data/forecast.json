@@ -1,191 +1,13 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-08T17:32:45.085Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T19:39:24.147Z",
   "locations": [
     {
       "locationId": "a-coruna",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 14,
+        "maxC": 15,
         "minC": 5
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 15,
-        "gustKmh": 23
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.82,
-          "wavePeriodS": 10.35,
-          "waveDirectionDeg": 327,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "lugo",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 8,
-        "minC": 2
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 10,
-        "gustKmh": 22
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-08T21:00:00+01:00",
-            "endsAt": "2026-12-09T11:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "712702"
-          }
-        ]
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "ourense",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 13,
-        "minC": 3
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 5,
-        "gustKmh": 7
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "pontevedra",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 14,
-        "minC": 3
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 10
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 1.16,
-          "wavePeriodS": 12.5,
-          "waveDirectionDeg": 281,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "oviedo",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 11,
-        "minC": 4
       },
       "sky": "poco_nuboso",
       "precipitation": {
@@ -197,14 +19,20 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 13,
-        "gustKmh": 24
+        "speedKmh": 14,
+        "gustKmh": 22
       },
       "storm": false,
       "calima": false,
-      "fog": true,
+      "fog": false,
       "marine": {
-        "status": "not_applicable"
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.94,
+          "wavePeriodS": 11.55,
+          "waveDirectionDeg": 318,
+          "source": "open-meteo"
+        }
       },
       "alerts": {
         "status": "ok",
@@ -220,24 +48,199 @@
       "primarySourceDescription": "Nubes altas"
     },
     {
-      "locationId": "gijon",
-      "date": "2026-12-09",
+      "locationId": "lugo",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 14,
-        "minC": 5
+        "maxC": 9,
+        "minC": 1
       },
-      "sky": "cubierto",
+      "sky": null,
       "precipitation": {
         "mm": 0,
-        "probabilityPercent": 35
+        "probabilityPercent": 0
       },
       "snow": {
         "cm": 0,
         "present": false
       },
       "wind": {
-        "speedKmh": 17,
-        "gustKmh": 26
+        "speedKmh": 8,
+        "gustKmh": 16
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-09T22:00:00+01:00",
+            "endsAt": "2026-12-10T09:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "712702"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T09:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "712702"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Bruma"
+    },
+    {
+      "locationId": "oviedo",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 12,
+        "minC": 3
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 5,
+        "gustKmh": 12
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "huesca",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 10,
+        "minC": 1
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 18,
+        "gustKmh": 27
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "ourense",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 13,
+        "minC": 1
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 4,
+        "gustKmh": 6
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "cantabria",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 7
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 5
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 12,
+        "gustKmh": 21
       },
       "storm": false,
       "calima": false,
@@ -245,11 +248,361 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 0.82,
-          "wavePeriodS": 11.65,
-          "waveDirectionDeg": 300,
+          "waveHeightM": 0.98,
+          "wavePeriodS": 11.25,
+          "waveDirectionDeg": 302,
           "source": "open-meteo"
         }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "pontevedra",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 13,
+        "minC": 2
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 11,
+        "gustKmh": 19
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 1.48,
+          "wavePeriodS": 13.2,
+          "waveDirectionDeg": 282,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "jaca",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 12,
+        "minC": -1
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 18,
+        "gustKmh": 35
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "viento",
+            "sourcePhenomenon": "Vientos",
+            "startsAt": "2026-12-11T12:00:00+01:00",
+            "endsAt": "2026-12-11T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "622201"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Nubes altas"
+    },
+    {
+      "locationId": "la-rioja",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 11,
+        "minC": 4
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 18,
+        "gustKmh": 30
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "gijon",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 4
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 15,
+        "gustKmh": 25
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.98,
+          "wavePeriodS": 11.9,
+          "waveDirectionDeg": 296,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "benasque",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 12,
+        "minC": -3
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 10
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 4,
+        "gustKmh": 16
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "viento",
+            "sourcePhenomenon": "Vientos",
+            "startsAt": "2026-12-11T12:00:00+01:00",
+            "endsAt": "2026-12-11T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "622201"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "pais-vasco",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 7
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 25
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 10,
+        "gustKmh": 19
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.94,
+          "wavePeriodS": 11.6,
+          "waveDirectionDeg": 313,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Nubes altas"
+    },
+    {
+      "locationId": "alcaniz",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 1
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 30,
+        "gustKmh": 47
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "navarra",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 11,
+        "minC": 4
+      },
+      "sky": "cubierto",
+      "precipitation": {
+        "mm": 0.1,
+        "probabilityPercent": 95
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 16,
+        "gustKmh": 29
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
       },
       "alerts": {
         "status": "ok",
@@ -265,13 +618,13 @@
       "primarySourceDescription": "Cubierto"
     },
     {
-      "locationId": "huesca",
-      "date": "2026-12-09",
+      "locationId": "zaragoza",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 9,
-        "minC": 1
+        "maxC": 14,
+        "minC": 5
       },
-      "sky": "nuboso",
+      "sky": "poco_nuboso",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -281,28 +634,18 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 6,
-        "gustKmh": 11
+        "speedKmh": 35,
+        "gustKmh": 55
       },
       "storm": false,
       "calima": false,
-      "fog": true,
+      "fog": false,
       "marine": {
         "status": "not_applicable"
       },
       "alerts": {
         "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-08T22:00:00+01:00",
-            "endsAt": "2026-12-09T11:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "622202"
-          }
-        ]
+        "alerts": []
       },
       "provenance": {
         "primary": "aemet",
@@ -311,14 +654,116 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Muy nuboso"
+      "primarySourceDescription": "Poco nuboso"
     },
     {
-      "locationId": "navarra",
-      "date": "2026-12-09",
+      "locationId": "teruel",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 8,
-        "minC": 2
+        "maxC": 13,
+        "minC": -3
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": null,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": null,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 9,
+        "gustKmh": 14
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "temperatura_minima",
+            "sourcePhenomenon": "Temperaturas mínimas",
+            "startsAt": "2026-12-10T00:00:00+01:00",
+            "endsAt": "2026-12-10T08:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "624401"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet"
+      },
+      "degradations": [
+        {
+          "metric": "precipitation.mm",
+          "reason": "source_error",
+          "attemptedSource": "open-meteo"
+        },
+        {
+          "metric": "snow.cm",
+          "reason": "source_error",
+          "attemptedSource": "open-meteo"
+        }
+      ],
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "alicante",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 18,
+        "minC": 8
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 12,
+        "gustKmh": 21
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.34,
+          "wavePeriodS": 6.05,
+          "waveDirectionDeg": 100,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "barcelona",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 15,
+        "minC": 8
       },
       "sky": "despejado",
       "precipitation": {
@@ -330,8 +775,98 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 19,
-        "gustKmh": 33
+        "speedKmh": 25,
+        "gustKmh": 45
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.36,
+          "wavePeriodS": 5.45,
+          "waveDirectionDeg": 62,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "castellon",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 15,
+        "minC": 6
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 11,
+        "gustKmh": 18
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.2,
+          "wavePeriodS": 5.8,
+          "waveDirectionDeg": 76,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "murcia",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 17,
+        "minC": 5
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 10,
+        "gustKmh": 16
       },
       "storm": false,
       "calima": false,
@@ -353,13 +888,13 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "jaca",
-      "date": "2026-12-09",
+      "locationId": "valencia",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 11,
-        "minC": -1
+        "maxC": 17,
+        "minC": 5
       },
-      "sky": "poco_nuboso",
+      "sky": "despejado",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -369,8 +904,137 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 6,
-        "gustKmh": 14
+        "speedKmh": 12,
+        "gustKmh": 19
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.26,
+          "wavePeriodS": 6.3,
+          "waveDirectionDeg": 63,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "lleida",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 9,
+        "minC": 0
+      },
+      "sky": "cubierto",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 9,
+        "gustKmh": 13
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Cubierto"
+    },
+    {
+      "locationId": "tarragona",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 16,
+        "minC": 6
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 9,
+        "gustKmh": 15
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.2,
+          "wavePeriodS": 5.75,
+          "waveDirectionDeg": 108,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "girona",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 16,
+        "minC": 2
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 11,
+        "gustKmh": 22
       },
       "storm": false,
       "calima": false,
@@ -389,13 +1053,284 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Nubes altas"
+      "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "benasque",
-      "date": "2026-12-09",
+      "locationId": "palencia",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 8,
+        "minC": 1
+      },
+      "sky": "cubierto",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 10,
+        "gustKmh": 16
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T22:00:00+01:00",
+            "endsAt": "2026-12-10T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "673402"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "673402"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Cubierto"
+    },
+    {
+      "locationId": "leon",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 9,
+        "minC": -2
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 9,
+        "gustKmh": 16
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T22:00:00+01:00",
+            "endsAt": "2026-12-10T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "672403"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "672403"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "zamora",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 7,
+        "minC": 0
+      },
+      "sky": "cubierto",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 12,
+        "gustKmh": 22
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T22:00:00+01:00",
+            "endsAt": "2026-12-10T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "674902"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "674902"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Cubierto"
+    },
+    {
+      "locationId": "burgos",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 8,
+        "minC": 1
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 22,
+        "gustKmh": 33
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T22:00:00+01:00",
+            "endsAt": "2026-12-10T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "670904"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "670904"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Poco nuboso"
+    },
+    {
+      "locationId": "avila",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 11,
+        "minC": -2
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 8,
+        "gustKmh": 16
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "soria",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 12,
         "minC": -3
       },
       "sky": "poco_nuboso",
@@ -408,7 +1343,7 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 5,
+        "speedKmh": 12,
         "gustKmh": 18
       },
       "storm": false,
@@ -428,16 +1363,16 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Nubes altas"
+      "primarySourceDescription": "Poco nuboso"
     },
     {
-      "locationId": "teruel",
-      "date": "2026-12-09",
+      "locationId": "valladolid",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 12,
-        "minC": -2
+        "maxC": 7,
+        "minC": 1
       },
-      "sky": "despejado",
+      "sky": "cubierto",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -447,8 +1382,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 14,
-        "gustKmh": 25
+        "speedKmh": 12,
+        "gustKmh": 20
       },
       "storm": false,
       "calima": false,
@@ -461,12 +1396,293 @@
         "alerts": [
           {
             "level": "amarillo",
-            "phenomenon": "temperatura_minima",
-            "sourcePhenomenon": "Temperaturas mínimas",
-            "startsAt": "2026-12-09T00:00:00+01:00",
-            "endsAt": "2026-12-09T07:59:59+01:00",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T22:00:00+01:00",
+            "endsAt": "2026-12-10T23:59:59+01:00",
             "source": "aemet",
-            "officialZoneId": "624401"
+            "officialZoneId": "674701"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "674701"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Cubierto"
+    },
+    {
+      "locationId": "salamanca",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 6,
+        "minC": -1
+      },
+      "sky": "cubierto",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 9,
+        "gustKmh": 16
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-09T22:00:00+01:00",
+            "endsAt": "2026-12-10T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "673701"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T22:00:00+01:00",
+            "endsAt": "2026-12-10T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "673701"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "673701"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Cubierto"
+    },
+    {
+      "locationId": "cuenca",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 15,
+        "minC": -3
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 16,
+        "gustKmh": 24
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "guadalajara",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 1
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 14,
+        "gustKmh": 21
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "albacete",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 12,
+        "minC": -3
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 7,
+        "gustKmh": 11
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "tarancon",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 11,
+        "minC": -2
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 13,
+        "gustKmh": 17
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "ciudad-real",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 11,
+        "minC": -1
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 8,
+        "gustKmh": 15
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-08T22:00:00+01:00",
+            "endsAt": "2026-12-09T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "681303"
           }
         ]
       },
@@ -480,11 +1696,11 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "la-rioja",
-      "date": "2026-12-09",
+      "locationId": "segovia",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 10,
-        "minC": 3
+        "maxC": 8,
+        "minC": -1
       },
       "sky": "poco_nuboso",
       "precipitation": {
@@ -496,12 +1712,12 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 22,
-        "gustKmh": 35
+        "speedKmh": 6,
+        "gustKmh": 12
       },
       "storm": false,
       "calima": false,
-      "fog": false,
+      "fog": true,
       "marine": {
         "status": "not_applicable"
       },
@@ -519,11 +1735,11 @@
       "primarySourceDescription": "Poco nuboso"
     },
     {
-      "locationId": "alcaniz",
-      "date": "2026-12-09",
+      "locationId": "toledo",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 12,
-        "minC": 1
+        "minC": -2
       },
       "sky": "despejado",
       "precipitation": {
@@ -535,8 +1751,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 21,
-        "gustKmh": 33
+        "speedKmh": 8,
+        "gustKmh": 14
       },
       "storm": false,
       "calima": false,
@@ -558,11 +1774,11 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "zaragoza",
-      "date": "2026-12-09",
+      "locationId": "madrid",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 12,
-        "minC": 4
+        "minC": 3
       },
       "sky": "despejado",
       "precipitation": {
@@ -574,8 +1790,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 25,
-        "gustKmh": 39
+        "speedKmh": 15,
+        "gustKmh": 23
       },
       "storm": false,
       "calima": false,
@@ -597,16 +1813,55 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "cantabria",
-      "date": "2026-12-09",
+      "locationId": "caceres",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 13,
-        "minC": 8
+        "maxC": 12,
+        "minC": 2
       },
-      "sky": "cubierto",
+      "sky": "despejado",
       "precipitation": {
         "mm": 0,
-        "probabilityPercent": 35
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 8,
+        "gustKmh": 14
+      },
+      "storm": false,
+      "calima": false,
+      "fog": true,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "plasencia",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 3
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
       },
       "snow": {
         "cm": 0,
@@ -614,96 +1869,6 @@
       },
       "wind": {
         "speedKmh": 11,
-        "gustKmh": 20
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.66,
-          "wavePeriodS": 12.15,
-          "waveDirectionDeg": 304,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Cubierto"
-    },
-    {
-      "locationId": "barcelona",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 14,
-        "minC": 7
-      },
-      "sky": "cubierto",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 20,
-        "gustKmh": 34
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.36,
-          "wavePeriodS": 4.9,
-          "waveDirectionDeg": 114,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Cubierto"
-    },
-    {
-      "locationId": "lleida",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 6,
-        "minC": 0
-      },
-      "sky": "cubierto",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 13,
         "gustKmh": 21
       },
       "storm": false,
@@ -719,19 +1884,10 @@
             "level": "amarillo",
             "phenomenon": "niebla",
             "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-07T22:00:00+01:00",
-            "endsAt": "2026-12-08T11:59:59+01:00",
+            "startsAt": "2026-12-10T00:00:00+01:00",
+            "endsAt": "2026-12-10T09:59:59+01:00",
             "source": "aemet",
-            "officialZoneId": "692503"
-          },
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-08T22:00:00+01:00",
-            "endsAt": "2026-12-09T11:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "692503"
+            "officialZoneId": "701002"
           }
         ]
       },
@@ -742,16 +1898,16 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Cubierto"
+      "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "girona",
-      "date": "2026-12-09",
+      "locationId": "badajoz",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 12,
-        "minC": 3
+        "maxC": 14,
+        "minC": 2
       },
-      "sky": "poco_nuboso",
+      "sky": "despejado",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -761,8 +1917,66 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 7,
-        "gustKmh": 13
+        "speedKmh": 8,
+        "gustKmh": 15
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T00:00:00+01:00",
+            "endsAt": "2026-12-10T09:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "700601"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T09:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "700601"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "sevilla",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 18,
+        "minC": 5
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 12,
+        "gustKmh": 20
       },
       "storm": false,
       "calima": false,
@@ -781,14 +1995,71 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Poco nuboso"
+      "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "alicante",
-      "date": "2026-12-09",
+      "locationId": "manzanares",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 11,
+        "minC": -1
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": null,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": null,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 8,
+        "gustKmh": 11
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-08T22:00:00+01:00",
+            "endsAt": "2026-12-09T11:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "681302"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet"
+      },
+      "degradations": [
+        {
+          "metric": "precipitation.mm",
+          "reason": "source_error",
+          "attemptedSource": "open-meteo"
+        },
+        {
+          "metric": "snow.cm",
+          "reason": "source_error",
+          "attemptedSource": "open-meteo"
+        }
+      ],
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "huelva",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 19,
-        "minC": 8
+        "minC": 6
       },
       "sky": "despejado",
       "precipitation": {
@@ -800,8 +2071,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 14,
-        "gustKmh": 26
+        "speedKmh": 10,
+        "gustKmh": 18
       },
       "storm": false,
       "calima": false,
@@ -809,9 +2080,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 0.44,
-          "wavePeriodS": 4.6,
-          "waveDirectionDeg": 104,
+          "waveHeightM": 0.18,
+          "wavePeriodS": 13.65,
+          "waveDirectionDeg": 244,
           "source": "open-meteo"
         }
       },
@@ -829,11 +2100,134 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "murcia",
-      "date": "2026-12-09",
+      "locationId": "cordoba",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 17,
+        "minC": 2
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 11,
+        "gustKmh": 18
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "jaen",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 14,
+        "minC": 6
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 8,
+        "gustKmh": 18
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "not_applicable"
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "cadiz",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 18,
-        "minC": 6
+        "minC": 10
+      },
+      "sky": "despejado",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 12,
+        "gustKmh": 21
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.6,
+          "wavePeriodS": 13.45,
+          "waveDirectionDeg": 278,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "granada",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 17,
+        "minC": 1
       },
       "sky": "despejado",
       "precipitation": {
@@ -868,253 +2262,11 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "burgos",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 7,
-        "minC": 0
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 25,
-        "gustKmh": 39
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Poco nuboso"
-    },
-    {
-      "locationId": "leon",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 8,
-        "minC": -2
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 12
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Nubes altas"
-    },
-    {
-      "locationId": "palencia",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 8,
-        "minC": 1
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 13,
-        "gustKmh": 20
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Poco nuboso"
-    },
-    {
-      "locationId": "tarragona",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 14,
-        "minC": 5
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 14,
-        "gustKmh": 23
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.24,
-          "wavePeriodS": 5.8,
-          "waveDirectionDeg": 95,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Poco nuboso"
-    },
-    {
-      "locationId": "zamora",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 8,
-        "minC": -1
-      },
-      "sky": "cubierto",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 14
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Cubierto"
-    },
-    {
-      "locationId": "pais-vasco",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 11.4,
-        "minC": 8
-      },
-      "sky": "cubierto",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 3
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 6.1,
-        "gustKmh": 13
-      },
-      "storm": false,
-      "calima": null,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.48,
-          "wavePeriodS": 11.35,
-          "waveDirectionDeg": 314,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Overcast"
-    },
-    {
-      "locationId": "guadalajara",
-      "date": "2026-12-09",
+      "locationId": "huescar",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 13,
-        "minC": 0
+        "minC": 2
       },
       "sky": "despejado",
       "precipitation": {
@@ -1149,11 +2301,11 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "avila",
-      "date": "2026-12-09",
+      "locationId": "merida",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 10,
-        "minC": -1
+        "maxC": 13,
+        "minC": 2
       },
       "sky": "despejado",
       "precipitation": {
@@ -1165,8 +2317,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 11,
-        "gustKmh": 20
+        "speedKmh": 8,
+        "gustKmh": 11
       },
       "storm": false,
       "calima": false,
@@ -1176,7 +2328,26 @@
       },
       "alerts": {
         "status": "ok",
-        "alerts": []
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-10T00:00:00+01:00",
+            "endsAt": "2026-12-10T09:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "700601"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "niebla",
+            "sourcePhenomenon": "Nieblas",
+            "startsAt": "2026-12-11T00:00:00+01:00",
+            "endsAt": "2026-12-11T09:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "700601"
+          }
+        ]
       },
       "provenance": {
         "primary": "aemet",
@@ -1188,52 +2359,13 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "segovia",
-      "date": "2026-12-09",
+      "locationId": "malaga",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 6,
-        "minC": -1
+        "maxC": 19,
+        "minC": 8
       },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 14
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "soria",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 11,
-        "minC": -3
-      },
-      "sky": "despejado",
+      "sky": "poco_nuboso",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -1244,13 +2376,19 @@
       },
       "wind": {
         "speedKmh": 12,
-        "gustKmh": 21
+        "gustKmh": 16
       },
       "storm": false,
       "calima": false,
       "fog": false,
       "marine": {
-        "status": "not_applicable"
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.2,
+          "wavePeriodS": 4.2,
+          "waveDirectionDeg": 126,
+          "source": "open-meteo"
+        }
       },
       "alerts": {
         "status": "ok",
@@ -1263,14 +2401,14 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Despejado"
+      "primarySourceDescription": "Poco nuboso"
     },
     {
-      "locationId": "cuenca",
-      "date": "2026-12-09",
+      "locationId": "melilla",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 14,
-        "minC": 2
+        "maxC": 19,
+        "minC": 10
       },
       "sky": "despejado",
       "precipitation": {
@@ -1289,7 +2427,13 @@
       "calima": false,
       "fog": false,
       "marine": {
-        "status": "not_applicable"
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.32,
+          "wavePeriodS": 5.95,
+          "waveDirectionDeg": 50,
+          "source": "open-meteo"
+        }
       },
       "alerts": {
         "status": "ok",
@@ -1305,132 +2449,11 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "valladolid",
-      "date": "2026-12-09",
+      "locationId": "almeria",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 9,
-        "minC": 0
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 10,
-        "gustKmh": 17
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Poco nuboso"
-    },
-    {
-      "locationId": "castellon",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 15.2,
-        "minC": 5.7
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7.9,
-        "gustKmh": 16.6
-      },
-      "storm": false,
-      "calima": null,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.36,
-          "wavePeriodS": 5.2,
-          "waveDirectionDeg": 76,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Mainly clear"
-    },
-    {
-      "locationId": "valencia",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 15.2,
-        "minC": 5.8
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 19.8
-      },
-      "storm": false,
-      "calima": null,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.36,
-          "wavePeriodS": 5.15,
-          "waveDirectionDeg": 68,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Mainly clear"
-    },
-    {
-      "locationId": "tarancon",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 11,
-        "minC": 2
+        "maxC": 18,
+        "minC": 10
       },
       "sky": "despejado",
       "precipitation": {
@@ -1449,728 +2472,11 @@
       "calima": false,
       "fog": false,
       "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "caceres",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 12,
-        "minC": 3
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 9,
-        "gustKmh": 17
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "albacete",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 11,
-        "minC": -1
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 11,
-        "gustKmh": 17
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "toledo",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 12,
-        "minC": 0
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 14
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "ciudad-real",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 10,
-        "minC": 2
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 12
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-09T00:00:00+01:00",
-            "endsAt": "2026-12-09T09:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "681303"
-          }
-        ]
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "plasencia",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 13,
-        "minC": 3
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 14
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "manzanares",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 11,
-        "minC": 1
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 13
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-09T00:00:00+01:00",
-            "endsAt": "2026-12-09T09:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "681302"
-          }
-        ]
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "salamanca",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 8.7,
-        "minC": -2.1
-      },
-      "sky": "poco_nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 11.2,
-        "gustKmh": 22.7
-      },
-      "storm": false,
-      "calima": null,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Mainly clear"
-    },
-    {
-      "locationId": "badajoz",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 14,
-        "minC": 3
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 10
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-09T00:00:00+01:00",
-            "endsAt": "2026-12-09T09:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "700601"
-          }
-        ]
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "merida",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 13,
-        "minC": 3
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 12
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "niebla",
-            "sourcePhenomenon": "Nieblas",
-            "startsAt": "2026-12-09T00:00:00+01:00",
-            "endsAt": "2026-12-09T09:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "700601"
-          }
-        ]
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "huelva",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 19,
-        "minC": 6
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 9,
-        "gustKmh": 15
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 0.26,
-          "wavePeriodS": 9.35,
-          "waveDirectionDeg": 180,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "jaen",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 14,
-        "minC": 7
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 19
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "huescar",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 13,
-        "minC": 1
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 10,
-        "gustKmh": 18
-      },
-      "storm": false,
-      "calima": false,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "sevilla",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 18,
-        "minC": 6
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 10,
-        "gustKmh": 17
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "cadiz",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 18,
-        "minC": 10
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 13,
-        "gustKmh": 22
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.5,
-          "wavePeriodS": 11.95,
-          "waveDirectionDeg": 263,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "granada",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 15,
-        "minC": 0
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 8,
-        "gustKmh": 13
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "almeria",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 18,
-        "minC": 10
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 16,
-        "gustKmh": 26
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.46,
-          "wavePeriodS": 4.3,
-          "waveDirectionDeg": 121,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "ibiza",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 18,
-        "minC": 6
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 5
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 11,
-        "gustKmh": 21
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.3,
-          "wavePeriodS": 4.95,
-          "waveDirectionDeg": 79,
+          "waveHeightM": 0.2,
+          "wavePeriodS": 5.1,
+          "waveDirectionDeg": 128,
           "source": "open-meteo"
         }
       },
@@ -2189,10 +2495,10 @@
     },
     {
       "locationId": "mallorca",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 18,
-        "minC": 3
+        "minC": 4
       },
       "sky": "despejado",
       "precipitation": {
@@ -2204,8 +2510,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 15,
-        "gustKmh": 26
+        "speedKmh": 14,
+        "gustKmh": 25
       },
       "storm": false,
       "calima": false,
@@ -2213,189 +2519,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 0.22,
-          "wavePeriodS": 4.85,
-          "waveDirectionDeg": 9,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "ceuta",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 18,
-        "minC": 14
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0.3,
-        "probabilityPercent": 95
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 27,
-        "gustKmh": 38
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 1.04,
-          "wavePeriodS": 6.45,
-          "waveDirectionDeg": 85,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Despejado"
-    },
-    {
-      "locationId": "madrid",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 10.7,
-        "minC": -0.6
-      },
-      "sky": null,
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 4.1,
-        "gustKmh": 11.2
-      },
-      "storm": false,
-      "calima": null,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Fog"
-    },
-    {
-      "locationId": "menorca",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 16,
-        "minC": 6
-      },
-      "sky": "nuboso",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 10
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 19,
-        "gustKmh": 33
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 1.28,
-          "wavePeriodS": 6.85,
-          "waveDirectionDeg": 20,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": [
-          {
-            "level": "amarillo",
-            "phenomenon": "costero",
-            "sourcePhenomenon": "Costeros",
-            "startsAt": "2026-12-10T00:00:00+01:00",
-            "endsAt": "2026-12-10T10:59:59+01:00",
-            "source": "aemet",
-            "officialZoneId": "645501C"
-          }
-        ]
-      },
-      "provenance": {
-        "primary": "aemet",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Nuboso"
-    },
-    {
-      "locationId": "melilla",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 18,
-        "minC": 11
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 21,
-        "gustKmh": 28
-      },
-      "storm": false,
-      "calima": false,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.88,
-          "wavePeriodS": 5,
-          "waveDirectionDeg": 45,
+          "waveHeightM": 0.4,
+          "wavePeriodS": 4.5,
+          "waveDirectionDeg": 312,
           "source": "open-meteo"
         }
       },
@@ -2414,14 +2540,14 @@
     },
     {
       "locationId": "la-palma",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 23,
-        "minC": 19
+        "maxC": 22,
+        "minC": 17
       },
-      "sky": "poco_nuboso",
+      "sky": "nuboso",
       "precipitation": {
-        "mm": 0.3,
+        "mm": 0.2,
         "probabilityPercent": 95
       },
       "snow": {
@@ -2429,8 +2555,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 16,
-        "gustKmh": 31
+        "speedKmh": 14,
+        "gustKmh": 28
       },
       "storm": false,
       "calima": false,
@@ -2438,9 +2564,64 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.46,
-          "wavePeriodS": 8.95,
-          "waveDirectionDeg": 37,
+          "waveHeightM": 1.58,
+          "wavePeriodS": 9.85,
+          "waveDirectionDeg": 34,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "calima",
+            "sourcePhenomenon": "Polvo en suspensión",
+            "startsAt": "2026-12-11T00:00:00-00:00",
+            "endsAt": "2026-12-11T23:59:59-00:00",
+            "source": "aemet",
+            "officialZoneId": "659303"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Muy nuboso"
+    },
+    {
+      "locationId": "ceuta",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 18,
+        "minC": 14
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 5
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 13,
+        "gustKmh": 21
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 0.42,
+          "wavePeriodS": 9.5,
+          "waveDirectionDeg": 79,
           "source": "open-meteo"
         }
       },
@@ -2459,10 +2640,10 @@
     },
     {
       "locationId": "porto",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 15.7,
-        "minC": 4.2
+        "maxC": 14.6,
+        "minC": 5.9
       },
       "sky": "despejado",
       "precipitation": {
@@ -2474,8 +2655,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 7.9,
-        "gustKmh": 15.8
+        "speedKmh": 7.6,
+        "gustKmh": 16.6
       },
       "storm": false,
       "calima": null,
@@ -2483,9 +2664,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.2,
-          "wavePeriodS": 12.5,
-          "waveDirectionDeg": 287,
+          "waveHeightM": 1.46,
+          "wavePeriodS": 12.8,
+          "waveDirectionDeg": 288,
           "source": "open-meteo"
         }
       },
@@ -2506,10 +2687,10 @@
     },
     {
       "locationId": "vila-real",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 9.5,
-        "minC": 1.1
+        "maxC": 9.6,
+        "minC": 0
       },
       "sky": "poco_nuboso",
       "precipitation": {
@@ -2522,7 +2703,7 @@
       },
       "wind": {
         "speedKmh": 7.2,
-        "gustKmh": 15.5
+        "gustKmh": 15.8
       },
       "storm": false,
       "calima": null,
@@ -2547,10 +2728,10 @@
     },
     {
       "locationId": "leiria",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 16.6,
-        "minC": 1.3
+        "maxC": 16.3,
+        "minC": -0.6
       },
       "sky": "despejado",
       "precipitation": {
@@ -2562,8 +2743,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 9.9,
-        "gustKmh": 19.8
+        "speedKmh": 7.6,
+        "gustKmh": 15.1
       },
       "storm": false,
       "calima": null,
@@ -2588,51 +2769,10 @@
     },
     {
       "locationId": "guarda",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 9.3,
-        "minC": 2.2
-      },
-      "sky": "despejado",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 13.9,
-        "gustKmh": 36
-      },
-      "storm": false,
-      "calima": null,
-      "fog": false,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "ipma",
-        "complementary": {
-          "precipitation.mm": "open-meteo",
-          "snow.cm": "open-meteo",
-          "wind.speedKmh": "open-meteo",
-          "wind.gustKmh": "open-meteo"
-        }
-      },
-      "primarySourceDescription": "Céu limpo"
-    },
-    {
-      "locationId": "lisboa",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 16.3,
-        "minC": 6.5
+        "maxC": 10.9,
+        "minC": 2.1
       },
       "sky": "poco_nuboso",
       "precipitation": {
@@ -2644,20 +2784,14 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 9.5,
-        "gustKmh": 22.3
+        "speedKmh": 11.7,
+        "gustKmh": 47.5
       },
       "storm": false,
       "calima": null,
       "fog": false,
       "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 1.16,
-          "wavePeriodS": 12.3,
-          "waveDirectionDeg": 292,
-          "source": "open-meteo"
-        }
+        "status": "not_applicable"
       },
       "alerts": {
         "status": "ok",
@@ -2675,11 +2809,11 @@
       "primarySourceDescription": "Céu pouco nublado"
     },
     {
-      "locationId": "evora",
-      "date": "2026-12-09",
+      "locationId": "lisboa",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 16.6,
-        "minC": 3
+        "maxC": 15.1,
+        "minC": 6.2
       },
       "sky": "despejado",
       "precipitation": {
@@ -2691,8 +2825,55 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 9,
-        "gustKmh": 17.6
+        "speedKmh": 6.5,
+        "gustKmh": 16.6
+      },
+      "storm": false,
+      "calima": null,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 1.46,
+          "wavePeriodS": 12.5,
+          "waveDirectionDeg": 294,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": []
+      },
+      "provenance": {
+        "primary": "ipma",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo",
+          "wind.speedKmh": "open-meteo",
+          "wind.gustKmh": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Céu limpo"
+    },
+    {
+      "locationId": "evora",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 15.6,
+        "minC": 0.8
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 6.2,
+        "gustKmh": 12.2
       },
       "storm": false,
       "calima": null,
@@ -2713,14 +2894,14 @@
           "wind.gustKmh": "open-meteo"
         }
       },
-      "primarySourceDescription": "Céu limpo"
+      "primarySourceDescription": "Céu pouco nublado"
     },
     {
       "locationId": "beja",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 16,
-        "minC": 5.3
+        "maxC": 15.1,
+        "minC": 3.4
       },
       "sky": "poco_nuboso",
       "precipitation": {
@@ -2732,8 +2913,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 9.4,
-        "gustKmh": 18
+        "speedKmh": 5.4,
+        "gustKmh": 12.2
       },
       "storm": false,
       "calima": null,
@@ -2758,10 +2939,10 @@
     },
     {
       "locationId": "faro",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 18.4,
-        "minC": 5.8
+        "maxC": 18,
+        "minC": 6.5
       },
       "sky": "despejado",
       "precipitation": {
@@ -2773,8 +2954,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 6.8,
-        "gustKmh": 14.4
+        "speedKmh": 6.5,
+        "gustKmh": 11.5
       },
       "storm": false,
       "calima": null,
@@ -2782,9 +2963,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 0.56,
-          "wavePeriodS": 9.55,
-          "waveDirectionDeg": 225,
+          "waveHeightM": 0.54,
+          "wavePeriodS": 12.9,
+          "waveDirectionDeg": 275,
           "source": "open-meteo"
         }
       },
@@ -2805,23 +2986,23 @@
     },
     {
       "locationId": "andorra-la-vella",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 10.8,
-        "minC": 7.1
+        "maxC": 13.7,
+        "minC": 7.6
       },
       "sky": "cubierto",
       "precipitation": {
         "mm": 0,
-        "probabilityPercent": 3
+        "probabilityPercent": 0
       },
       "snow": {
         "cm": 0,
         "present": false
       },
       "wind": {
-        "speedKmh": 17.2,
-        "gustKmh": 40.7
+        "speedKmh": 10.3,
+        "gustKmh": 28.4
       },
       "storm": false,
       "calima": null,
@@ -2839,12 +3020,12 @@
     },
     {
       "locationId": "la-gomera",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 24,
+        "maxC": 26,
         "minC": 19
       },
-      "sky": "despejado",
+      "sky": "poco_nuboso",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -2854,8 +3035,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 35,
-        "gustKmh": 49
+        "speedKmh": 29,
+        "gustKmh": 42
       },
       "storm": false,
       "calima": false,
@@ -2863,9 +3044,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.24,
-          "wavePeriodS": 8.6,
-          "waveDirectionDeg": 26,
+          "waveHeightM": 1.42,
+          "wavePeriodS": 9.45,
+          "waveDirectionDeg": 18,
           "source": "open-meteo"
         }
       },
@@ -2877,15 +3058,6 @@
             "phenomenon": "costero",
             "sourcePhenomenon": "Costeros",
             "startsAt": "2026-12-09T18:00:00-00:00",
-            "endsAt": "2026-12-09T23:59:59-00:00",
-            "source": "aemet",
-            "officialZoneId": "659401C"
-          },
-          {
-            "level": "amarillo",
-            "phenomenon": "costero",
-            "sourcePhenomenon": "Costeros",
-            "startsAt": "2026-12-10T00:00:00-00:00",
             "endsAt": "2026-12-10T23:59:59-00:00",
             "source": "aemet",
             "officialZoneId": "659401C"
@@ -2898,6 +3070,15 @@
             "endsAt": "2026-12-10T23:59:59-00:00",
             "source": "aemet",
             "officialZoneId": "659401"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "calima",
+            "sourcePhenomenon": "Polvo en suspensión",
+            "startsAt": "2026-12-11T00:00:00-00:00",
+            "endsAt": "2026-12-11T23:59:59-00:00",
+            "source": "aemet",
+            "officialZoneId": "659401"
           }
         ]
       },
@@ -2908,16 +3089,16 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Despejado"
+      "primarySourceDescription": "Nubes altas"
     },
     {
-      "locationId": "fuerteventura",
-      "date": "2026-12-09",
+      "locationId": "menorca",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 22,
-        "minC": 19
+        "maxC": 16,
+        "minC": 11
       },
-      "sky": "despejado",
+      "sky": "nuboso",
       "precipitation": {
         "mm": 0,
         "probabilityPercent": 0
@@ -2927,8 +3108,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 38,
-        "gustKmh": 49
+        "speedKmh": 32,
+        "gustKmh": 51
       },
       "storm": false,
       "calima": false,
@@ -2936,15 +3117,34 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.52,
-          "wavePeriodS": 5.25,
-          "waveDirectionDeg": 60,
+          "waveHeightM": 2.08,
+          "wavePeriodS": 7.75,
+          "waveDirectionDeg": 13,
           "source": "open-meteo"
         }
       },
       "alerts": {
         "status": "ok",
-        "alerts": []
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "costero",
+            "sourcePhenomenon": "Costeros",
+            "startsAt": "2026-12-10T00:00:00+01:00",
+            "endsAt": "2026-12-10T13:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "645501C"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "costero",
+            "sourcePhenomenon": "Costeros",
+            "startsAt": "2026-12-11T21:00:00+01:00",
+            "endsAt": "2026-12-11T23:59:59+01:00",
+            "source": "aemet",
+            "officialZoneId": "645501C"
+          }
+        ]
       },
       "provenance": {
         "primary": "aemet",
@@ -2953,27 +3153,27 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Despejado"
+      "primarySourceDescription": "Muy nuboso"
     },
     {
       "locationId": "tenerife",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
         "maxC": 23,
-        "minC": 20
+        "minC": 19
       },
-      "sky": "despejado",
+      "sky": "poco_nuboso",
       "precipitation": {
         "mm": 0,
-        "probabilityPercent": 10
+        "probabilityPercent": 5
       },
       "snow": {
         "cm": 0,
         "present": false
       },
       "wind": {
-        "speedKmh": 30,
-        "gustKmh": 43
+        "speedKmh": 26,
+        "gustKmh": 35
       },
       "storm": false,
       "calima": false,
@@ -2981,9 +3181,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.6,
-          "wavePeriodS": 6.1,
-          "waveDirectionDeg": 64,
+          "waveHeightM": 1.68,
+          "wavePeriodS": 6.35,
+          "waveDirectionDeg": 63,
           "source": "open-meteo"
         }
       },
@@ -2998,6 +3198,15 @@
             "endsAt": "2026-12-10T23:59:59-00:00",
             "source": "aemet",
             "officialZoneId": "659602"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "calima",
+            "sourcePhenomenon": "Polvo en suspensión",
+            "startsAt": "2026-12-11T00:00:00-00:00",
+            "endsAt": "2026-12-11T23:59:59-00:00",
+            "source": "aemet",
+            "officialZoneId": "659602"
           }
         ]
       },
@@ -3008,14 +3217,14 @@
           "snow.cm": "open-meteo"
         }
       },
-      "primarySourceDescription": "Despejado"
+      "primarySourceDescription": "Poco nuboso"
     },
     {
-      "locationId": "lanzarote",
-      "date": "2026-12-09",
+      "locationId": "ibiza",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 23,
-        "minC": 18
+        "maxC": 17,
+        "minC": 7
       },
       "sky": "despejado",
       "precipitation": {
@@ -3027,8 +3236,8 @@
         "present": false
       },
       "wind": {
-        "speedKmh": 38,
-        "gustKmh": 50
+        "speedKmh": 14,
+        "gustKmh": 26
       },
       "storm": false,
       "calima": false,
@@ -3036,9 +3245,9 @@
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.38,
-          "wavePeriodS": 5.2,
-          "waveDirectionDeg": 66,
+          "waveHeightM": 0.52,
+          "wavePeriodS": 5.65,
+          "waveDirectionDeg": 55,
           "source": "open-meteo"
         }
       },
@@ -3056,110 +3265,34 @@
       "primarySourceDescription": "Despejado"
     },
     {
-      "locationId": "cordoba",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 16.5,
-        "minC": 2.7
-      },
-      "sky": null,
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7,
-        "gustKmh": 16.2
-      },
-      "storm": false,
-      "calima": null,
-      "fog": true,
-      "marine": {
-        "status": "not_applicable"
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Fog"
-    },
-    {
-      "locationId": "malaga",
-      "date": "2026-12-09",
-      "temperature": {
-        "maxC": 17.7,
-        "minC": 9.5
-      },
-      "sky": "cubierto",
-      "precipitation": {
-        "mm": 0,
-        "probabilityPercent": 0
-      },
-      "snow": {
-        "cm": 0,
-        "present": false
-      },
-      "wind": {
-        "speedKmh": 7.1,
-        "gustKmh": 18
-      },
-      "storm": false,
-      "calima": null,
-      "fog": false,
-      "marine": {
-        "status": "ok",
-        "data": {
-          "waveHeightM": 0.64,
-          "wavePeriodS": 5.15,
-          "waveDirectionDeg": 126,
-          "source": "open-meteo"
-        }
-      },
-      "alerts": {
-        "status": "ok",
-        "alerts": []
-      },
-      "provenance": {
-        "primary": "open-meteo"
-      },
-      "primarySourceDescription": "Overcast"
-    },
-    {
       "locationId": "gran-canaria",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "temperature": {
-        "maxC": 22.3,
-        "minC": 19.3
+        "maxC": 23,
+        "minC": 19
       },
-      "sky": "cubierto",
+      "sky": "despejado",
       "precipitation": {
         "mm": 0,
-        "probabilityPercent": 3
+        "probabilityPercent": 0
       },
       "snow": {
         "cm": 0,
         "present": false
       },
       "wind": {
-        "speedKmh": 16.3,
-        "gustKmh": 31
+        "speedKmh": 13,
+        "gustKmh": 25
       },
       "storm": false,
-      "calima": null,
+      "calima": false,
       "fog": false,
       "marine": {
         "status": "ok",
         "data": {
-          "waveHeightM": 1.92,
-          "wavePeriodS": 6.55,
-          "waveDirectionDeg": 40,
+          "waveHeightM": 1.94,
+          "wavePeriodS": 6.8,
+          "waveDirectionDeg": 37,
           "source": "open-meteo"
         }
       },
@@ -3174,13 +3307,144 @@
             "endsAt": "2026-12-10T23:59:59-00:00",
             "source": "aemet",
             "officialZoneId": "659001"
+          },
+          {
+            "level": "amarillo",
+            "phenomenon": "calima",
+            "sourcePhenomenon": "Polvo en suspensión",
+            "startsAt": "2026-12-11T00:00:00-00:00",
+            "endsAt": "2026-12-11T23:59:59-00:00",
+            "source": "aemet",
+            "officialZoneId": "659001"
           }
         ]
       },
       "provenance": {
-        "primary": "open-meteo"
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
       },
-      "primarySourceDescription": "Overcast"
+      "primarySourceDescription": "Despejado"
+    },
+    {
+      "locationId": "fuerteventura",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 22,
+        "minC": 18
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": 0,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": 0,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 35,
+        "gustKmh": 44
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 1.46,
+          "wavePeriodS": 5.3,
+          "waveDirectionDeg": 56,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "calima",
+            "sourcePhenomenon": "Polvo en suspensión",
+            "startsAt": "2026-12-11T00:00:00-00:00",
+            "endsAt": "2026-12-11T23:59:59-00:00",
+            "source": "aemet",
+            "officialZoneId": "659201"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet",
+        "complementary": {
+          "precipitation.mm": "open-meteo",
+          "snow.cm": "open-meteo"
+        }
+      },
+      "primarySourceDescription": "Nubes altas"
+    },
+    {
+      "locationId": "lanzarote",
+      "date": "2026-12-10",
+      "temperature": {
+        "maxC": 22,
+        "minC": 17
+      },
+      "sky": "poco_nuboso",
+      "precipitation": {
+        "mm": null,
+        "probabilityPercent": 0
+      },
+      "snow": {
+        "cm": null,
+        "present": false
+      },
+      "wind": {
+        "speedKmh": 31,
+        "gustKmh": 41
+      },
+      "storm": false,
+      "calima": false,
+      "fog": false,
+      "marine": {
+        "status": "ok",
+        "data": {
+          "waveHeightM": 1.3,
+          "wavePeriodS": 5.2,
+          "waveDirectionDeg": 60,
+          "source": "open-meteo"
+        }
+      },
+      "alerts": {
+        "status": "ok",
+        "alerts": [
+          {
+            "level": "amarillo",
+            "phenomenon": "calima",
+            "sourcePhenomenon": "Polvo en suspensión",
+            "startsAt": "2026-12-11T00:00:00-00:00",
+            "endsAt": "2026-12-11T23:59:59-00:00",
+            "source": "aemet",
+            "officialZoneId": "659101"
+          }
+        ]
+      },
+      "provenance": {
+        "primary": "aemet"
+      },
+      "degradations": [
+        {
+          "metric": "precipitation.mm",
+          "reason": "source_error",
+          "attemptedSource": "open-meteo"
+        },
+        {
+          "metric": "snow.cm",
+          "reason": "source_error",
+          "attemptedSource": "open-meteo"
+        }
+      ],
+      "primarySourceDescription": "Poco nuboso"
     }
   ],
   "meta": {

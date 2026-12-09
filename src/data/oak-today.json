@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-08T17:32:47.112Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T19:39:25.768Z",
   "source": "ai",
   "dayMode": "invasion",
   "serious": false,
@@ -9,19 +9,19 @@
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "Vaya... En el mapa domina el cielo despejado. Observamos la claridad en la mayor parte del mapa."
+      "text": "Vaya... En el mapa domina el cielo despejado. Observado en 37 de los 73 lugares con dato del mapa."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
       "tone": "epico",
-      "text": "¡Interesante! El oleaje destaca en Canarias. El mar agitado sugiere una actividad inusual en las costas."
+      "text": "¡Interesante! El oleaje destaca en Canarias. Además, Solrock aparece en 29 lugares del mapa."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
-      "tone": "guasa",
-      "text": "Curioso... En Canarias se concentran las máximas más altas. Hoppip, con su leve brío, apenas logrará quedarse quieto."
+      "tone": "neutral",
+      "text": "Curioso... En el noroeste domina el cielo poco nuboso. Hippowdon se encuentra en 3 lugares: La Gomera, Tenerife y Gran Canaria."
     }
   ]
 }
