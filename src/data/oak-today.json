@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-09T19:39:25.768Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T21:35:54.321Z",
   "source": "ai",
-  "dayMode": "invasion",
+  "dayMode": "avistamiento",
   "serious": false,
   "dialogues": [
     {
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "Vaya... En el mapa domina el cielo despejado. Observado en 37 de los 73 lugares con dato del mapa."
+      "text": "Vaya... En el mapa domina el cielo poco nuboso. Observemos cómo afecta la claridad."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
-      "tone": "epico",
-      "text": "¡Interesante! El oleaje destaca en Canarias. Además, Solrock aparece en 29 lugares del mapa."
+      "tone": "cientifico",
+      "text": "Curioso... En Canarias hay calima. Además, Kyogre se limita al País Vasco."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
-      "tone": "neutral",
-      "text": "Curioso... En el noroeste domina el cielo poco nuboso. Hippowdon se encuentra en 3 lugares: La Gomera, Tenerife y Gran Canaria."
+      "tone": "guasa",
+      "text": "Interesante... El viento gana protagonismo en Baleares. Gyarados se cierne sobre el mar; mejor mantener la distancia."
     }
   ]
 }
