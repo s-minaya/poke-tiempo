@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-13",
+    "focusPokemonId": "gyarados",
+    "leitmotifIds": [
+      "castform-vestuario"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "focusPokemonId": "kyogre",
     "leitmotifIds": [
@@ -29,12 +36,5 @@
     "date": "2026-12-07",
     "focusPokemonId": "solrock",
     "leitmotifIds": []
-  },
-  {
-    "date": "2026-12-06",
-    "focusPokemonId": "hippowdon",
-    "leitmotifIds": [
-      "castform-vestuario"
-    ]
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-10T21:35:54.321Z",
-  "source": "ai",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T21:15:26.371Z",
+  "source": "fallback",
   "dayMode": "avistamiento",
   "serious": false,
   "dialogues": [
@@ -9,19 +9,19 @@
       "id": "dialogue-1",
       "role": "apertura",
       "tone": "neutral",
-      "text": "Vaya... En el mapa domina el cielo poco nuboso. Observemos cómo afecta la claridad."
+      "text": "Bien. El cielo está despejado en el mapa. La previsión es para el domingo."
     },
     {
       "id": "dialogue-2",
       "role": "foco",
       "tone": "cientifico",
-      "text": "Curioso... En Canarias hay calima. Además, Kyogre se limita al País Vasco."
+      "text": "Curioso... El cielo está poco nuboso entre los lugares de Portugal representados en el mapa; además, Gyarados solo aparece en Menorca. Habrá que anotarlo."
     },
     {
       "id": "dialogue-3",
       "role": "cierre",
       "tone": "guasa",
-      "text": "Interesante... El viento gana protagonismo en Baleares. Gyarados se cierne sobre el mar; mejor mantener la distancia."
+      "text": "Otra vez Castform de mudanza en el vestuario. Cielo nuboso en Baleares; además, esta vez, Niebla: aparece en 9 lugares."
     }
   ]
 }
